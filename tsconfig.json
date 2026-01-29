@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+        "target": "es2022",
+        "module": "commonjs",
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "resolveJsonModule": true,
+        "declaration": true,
+        "declarationMap": true,
+        "sourceMap": true,
+        "outDir": "./dist",
+        "moduleResolution": "node"
+    },
+    "include": [
+        "./scripts/**/*.ts",
+        "./test/**/*.ts",
+        "./hardhat.config.ts"
+    ],
+    "files": [
+        "./hardhat.config.ts"
+    ]
+}
